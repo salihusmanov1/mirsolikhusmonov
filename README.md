@@ -1,2 +1,1 @@
-# mirsolikhusmonov
-Github Profile Page For Mirsolikh Usmonov
+# Hi there, I'm Mirsolikh 👋
